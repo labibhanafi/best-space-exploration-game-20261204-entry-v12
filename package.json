@@ -1,0 +1,1 @@
+{"description":"Demesne — a territory-claiming chart race on the Hallow Lattice: two houses, one board, sixty percent or nothing. A make.fun entry.","name":"demesne-claimed-board","private":true,"scripts":{"handin":"node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}
